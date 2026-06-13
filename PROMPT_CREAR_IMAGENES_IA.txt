@@ -1,0 +1,78 @@
+Utilizar la fotografía de referencia como fuente principal de identidad facial. Mantener exactamente la misma persona, misma estructura facial, forma del rostro, ojos, nariz, labios, mandíbula, tono de piel, edad aparente y línea del cabello. No reinterpretar ni modificar la identidad.
+
+Crear un retrato editorial cinematográfico de lujo.
+
+El sujeto aparece vistiendo traje negro premium y camisa negra, proyectando una presencia dominante, elegante y reservada.
+
+Pose:
+
+Cabeza ligeramente inclinada hacia abajo.
+Mirada desviada hacia un lado.
+Expresión seria y controlada.
+Lenguaje corporal de poder silencioso.
+Actitud de empresario exitoso.
+
+Vestuario:
+
+Traje negro de alta costura.
+Camisa negra.
+Gafas oscuras premium estilo ejecutivo.
+Apariencia impecable.
+
+Iluminación:
+
+Luz suave lateral desde la izquierda.
+Sombras profundas y cinematográficas.
+Contraste alto.
+Iluminación de estudio profesional.
+Transición dramática entre luces y sombras.
+Ambientación oscura y elegante.
+
+Fondo:
+
+Fondo minimalista negro.
+Degradado oscuro.
+Bruma sutil.
+Destello rojo cinematográfico ocupando parte del encuadre.
+Estética premium de campaña publicitaria de lujo.
+
+Calidad visual:
+
+Ultra photorealistic.
+Hyper realistic skin texture.
+Visible skin pores.
+Natural facial anatomy.
+Detailed hair strands.
+Editorial photography.
+Luxury magazine cover.
+Premium fashion campaign.
+Cinematic color grading.
+Shallow depth of field.
+Soft shadows.
+HDR.
+8K.
+Professional studio photography.
+Sharp focus on face.
+Realistic reflections on sunglasses.
+
+Composición:
+
+Retrato vertical.
+Encuadre de pecho hacia arriba.
+Sujeto ligeramente desplazado del centro.
+Espacio negativo abundante.
+Estética minimalista.
+Aspect ratio 2:3.
+
+Estilo visual:
+
+Tom Ford campaign.
+Forbes billionaire portrait.
+Luxury executive aesthetic.
+Dark luxury.
+Old money atmosphere.
+Premium editorial photography.
+Cinematic prestige look.
+Negative Prompt
+
+No facial modifications, no face morphing, no identity drift, no smiling, no cartoon, no anime, no CGI look, no plastic skin, no beauty filter, no exaggerated jawline, no artificial eyes, no distorted proportions, no low detail, no oversaturated colors, no extra accessories, no youthful alteration, no age modification, no unrealistic skin smoothing.
